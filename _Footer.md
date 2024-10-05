@@ -1,1 +1,1 @@
-![PHEV](https://www.dreamstime.com/plug-hybrid-electric-vehicles-phev-icon-half-section-part-energy-fuel-engine-symbol-vector-image258459741)
+![PHEV](https://cdn-img.automoto.it/images/26783954/800x/20220115-094229738-3747.jpeg)
